@@ -1,5 +1,10 @@
 # FAQ Page with Searchable Accordion
 
+## Live demo
+
+https://upwork-demo-w7-faq-page-with-search.vercel.app
+
+
 A single-page FAQ demo built with Next.js (App Router) + TypeScript + Tailwind CSS. It shows 15 seeded questions across three categories (Billing, Setup, Security) with live client-side search, category filter chips, expand/collapse accordions, and "Was this helpful?" vote counters.
 
 ## What this demonstrates
